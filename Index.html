@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+    <div class="screen">
+      <div id="history" class="history"></div>
+      <input id="display" class="display" type="text" readonly value="0">
+    </div>
+
+    <div class="buttons">
+      <!-- row 1 -->
+      <button data-fn="clear" class="btn function">C</button>
+      <button data-fn="back" class="btn function">⌫</button>
+      <button data-fn="(" class="btn function">(</button>
+      <button data-fn=")" class="btn function">)</button>
+      <button data-fn="divide" class="btn op">÷</button>
+
+      <!-- row 2 -->
+      <button data-fn="sin" class="btn fn">sin</button>
+      <button data-fn="cos" class="btn fn">cos</button>
+      <button data-fn="tan" class="btn fn">tan</button>
+      <button data-fn="sqrt" class="btn fn">√</button>
+      <button data-fn="multiply" class="btn op">×</button>
+
+      <!-- row 3 -->
+      <button data-fn="ln" class="btn fn">ln</button>
+      <button data-fn="log" class="btn fn">log</button>
+      <button data-fn="pow2" class="btn fn">x²</button>
+      <button data-fn="pow" class="btn fn">x^y</button>
+      <button data-fn="minus" class="btn op">−</button>
+
+      <!-- row 4 -->
+      <button data-fn="7" class="btn num">7</button>
+      <button data-fn="8" class="btn num">8</button>
+      <button data-fn="9" class="btn num">9</button>
+      <button data-fn="fact" class="btn fn">n!</button>
+      <button data-fn="plus" class="btn op">+</button>
+
+      <!-- row 5 -->
+      <button data-fn="4" class="btn num">4</button>
+      <button data-fn="5" class="btn num">5</button>
+      <button data-fn="6" class="btn num">6</button>
+      <button data-fn="inv" class="btn fn">1/x</button>
+      <button data-fn="plusminus" class="btn function">±</button>
+
+      <!-- row 6 -->
+      <button data-fn="1" class="btn num">1</button>
+      <button data-fn="2" class="btn num">2</button>
+      <button data-fn="3" class="btn num">3</button>
+      <button data-fn="dot" class="btn num">.</button>
+      <button data-fn="equals" class="btn equals">=</button>
+
+      <!-- row 7 -->
+      <button data-fn="0" class="btn num zero">0</button>
+      <button data-fn="ans" class="btn fn">Ans</button>
+      <button data-fn="pi" class="btn fn">π</button>
+      <button data-fn="e" class="btn fn">e</button>
+      <button data-fn="blank" class="btn blank"></button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
